@@ -26,23 +26,24 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Rimba Serene — Resort & Chalet | Resor & Chalet",
+  title: "Ombak Serene — Beachfront Resort & Chalet, Terengganu | Resor Tepi Pantai",
   description:
-    "A family-run rainforest retreat in Malaysia. Five handcrafted chalets, canopy pools, river spas and 360° virtual tours. Book direct for the best rate. / Peranginan rimba di Malaysia — tempah terus untuk kadar terbaik.",
+    "A family-run beachfront retreat on Pantai Penarik, Terengganu. Five handcrafted chalets, a sea-edge infinity pool, ocean spa, turtle hatchery and 360° virtual tours. Book direct for the best rate. / Resor tepi pantai di Terengganu — tempah terus untuk kadar terbaik.",
   keywords: [
-    "resort Malaysia",
-    "rainforest chalet",
-    "chalet Hulu Langat",
-    "resor rimba",
-    "romantic getaway Malaysia",
-    "family lodge",
+    "beach resort Terengganu",
+    "chalet pantai",
+    "Pantai Penarik",
+    "resort tepi laut Malaysia",
+    "honeymoon Terengganu",
+    "family beach lodge",
+    "resor tepi pantai",
   ],
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f4ec" },
-    { media: "(prefers-color-scheme: dark)", color: "#101a13" },
+    { media: "(prefers-color-scheme: light)", color: "#f8f5ec" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e1620" },
   ],
   width: "device-width",
   initialScale: 1,

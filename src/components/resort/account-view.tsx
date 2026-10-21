@@ -102,10 +102,10 @@ function AuthPanel() {
 
   const applyDemo = (kind: "guest" | "admin") => {
     if (kind === "guest") {
-      setEmail("demo@rimbaserene.my");
+      setEmail("demo@ombakserene.my");
       setPassword("demo1234");
     } else {
-      setEmail("admin@rimbaserene.my");
+      setEmail("admin@ombakserene.my");
       setPassword("admin1234");
     }
   };
@@ -139,12 +139,12 @@ function AuthPanel() {
             <div className="grid grid-cols-2 gap-2">
               <button onClick={() => applyDemo("guest")} className="rounded-xl border border-border bg-card p-2.5 text-left text-xs transition hover:border-gold">
                 <div className="font-bold">{t.auth.demoGuest}</div>
-                <div className="text-muted-foreground">demo@rimbaserene.my</div>
+                <div className="text-muted-foreground">demo@ombakserene.my</div>
                 <div className="text-muted-foreground">demo1234</div>
               </button>
               <button onClick={() => applyDemo("admin")} className="rounded-xl border border-border bg-card p-2.5 text-left text-xs transition hover:border-gold">
                 <div className="flex items-center gap-1 font-bold"><Crown className="h-3 w-3 text-gold" /> {t.auth.demoAdmin}</div>
-                <div className="text-muted-foreground">admin@rimbaserene.my</div>
+                <div className="text-muted-foreground">admin@ombakserene.my</div>
                 <div className="text-muted-foreground">admin1234</div>
               </button>
             </div>
@@ -203,31 +203,33 @@ function ProfilePanel() {
   return (
     <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} className="mx-auto max-w-3xl space-y-6">
       {/* Profile card */}
-      <div className="flex flex-wrap items-center gap-5 rounded-3xl border border-border bg-card p-8">
-        <div className="flex h-20 w-20 items-center justify-center rounded-full bg-primary text-2xl font-bold text-primary-foreground">
-          {(session?.user?.name ?? "U").slice(0, 1).toUpperCase()}
-        </div>
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <h1 className="font-heading truncate text-2xl font-bold">{session?.user?.name}</h1>
-            <Badge className={isAdmin ? "border-0 bg-gold text-[oklch(0.2_0.03_160)]" : ""}>
-              <Crown className="mr-1 h-3 w-3" /> {isAdmin ? t.auth.roleAdmin : t.auth.roleGuest}
-            </Badge>
+      <div className="flex flex-wrap items-center gap-5 rounded-3xl border border-border bg-card p-6 sm:p-8">
+        <div className="flex min-w-0 flex-1 items-center gap-5">
+          <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-primary text-2xl font-bold text-primary-foreground">
+            {(session?.user?.name ?? "U").slice(0, 1).toUpperCase()}
           </div>
-          <p className="mt-0.5 flex items-center gap-1.5 text-sm text-muted-foreground">
-            <Mail className="h-3.5 w-3.5" /> {session?.user?.email}
-          </p>
-          {session?.user && (
-            <p className="text-xs text-muted-foreground">{t.auth.memberSince} {formatDate((session.user as any).createdAt ?? new Date(), lang)}</p>
-          )}
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="font-heading truncate text-2xl font-bold">{session?.user?.name}</h1>
+              <Badge className={isAdmin ? "border-0 bg-gold text-[oklch(0.2_0.04_220)]" : ""}>
+                <Crown className="mr-1 h-3 w-3" /> {isAdmin ? t.auth.roleAdmin : t.auth.roleGuest}
+              </Badge>
+            </div>
+            <p className="mt-0.5 flex items-center gap-1.5 truncate text-sm text-muted-foreground">
+              <Mail className="h-3.5 w-3.5 shrink-0" /> <span className="truncate">{session?.user?.email}</span>
+            </p>
+            {session?.user && (
+              <p className="text-xs text-muted-foreground">{t.auth.memberSince} {formatDate((session.user as any).createdAt ?? new Date(), lang)}</p>
+            )}
+          </div>
         </div>
-        <div className="flex gap-2">
+        <div className="flex w-full gap-2 sm:w-auto">
           {isAdmin && (
-            <Button className="rounded-full" onClick={() => navigate("admin")}>
+            <Button className="flex-1 rounded-full sm:flex-none" onClick={() => navigate("admin")}>
               <Crown className="mr-2 h-4 w-4 text-gold" /> {t.auth.adminPanel}
             </Button>
           )}
-          <Button variant="outline" className="rounded-full" onClick={() => signOut({ callbackUrl: "/" })}>
+          <Button variant="outline" className="flex-1 rounded-full sm:flex-none" onClick={() => signOut({ callbackUrl: "/" })}>
             <LogOut className="mr-2 h-4 w-4" /> {t.nav.signOut}
           </Button>
         </div>

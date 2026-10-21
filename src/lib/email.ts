@@ -8,8 +8,8 @@ import { Resend } from "resend";
 import { db } from "@/lib/db";
 import { formatMoney } from "@/lib/format";
 
-const FROM = process.env.RESEND_FROM || "Rimba Serene <onboarding@resend.dev>";
-const CONCIERGE = process.env.CONCIERGE_EMAIL || "concierge@rimbaserene.my";
+const FROM = process.env.RESEND_FROM || "Ombak Serene <onboarding@resend.dev>";
+const CONCIERGE = process.env.CONCIERGE_EMAIL || "concierge@ombakserene.my";
 
 function getResend(): Resend | null {
   const key = process.env.RESEND_API_KEY;
@@ -38,16 +38,16 @@ function emailHtml(b: BookingEmailData): string {
   return `<!doctype html>
 <html><body style="margin:0;padding:0;background:#f4f1ea;font-family:Georgia,'Times New Roman',serif;">
   <div style="max-width:560px;margin:0 auto;padding:32px 24px;">
-    <div style="background:#0f1f14;border-radius:16px 16px 0 0;padding:28px 32px;text-align:center;">
-      <div style="color:#e8c47a;font-size:13px;letter-spacing:3px;text-transform:uppercase;">Rimba Serene</div>
-      <div style="color:#f4f1ea;font-size:22px;margin-top:6px;">Resort &amp; Chalet</div>
+    <div style="background:#0e2231;border-radius:16px 16px 0 0;padding:28px 32px;text-align:center;">
+      <div style="color:#e8c47a;font-size:13px;letter-spacing:3px;text-transform:uppercase;">Ombak Serene</div>
+      <div style="color:#f4f1ea;font-size:22px;margin-top:6px;">Resort &amp; Chalet · Terengganu</div>
     </div>
     <div style="background:#ffffff;padding:32px;border-radius:0 0 16px 16px;">
-      <h1 style="font-size:20px;color:#0f1f14;margin:0 0 8px;">Thank you, ${b.guestName}! / Terima kasih!</h1>
-      <p style="color:#4a5a4e;font-size:14px;line-height:1.6;margin:0 0 20px;">
-        Your rainforest stay is confirmed. Penginapan rimba anda telah disahkan.
+      <h1 style="font-size:20px;color:#0e2231;margin:0 0 8px;">Thank you, ${b.guestName}! / Terima kasih!</h1>
+      <p style="color:#4a5a64;font-size:14px;line-height:1.6;margin:0 0 20px;">
+        Your beachfront stay is confirmed. Penginapan tepi pantai anda telah disahkan.
       </p>
-      <table style="width:100%;border-collapse:collapse;font-size:14px;color:#22301f;">
+      <table style="width:100%;border-collapse:collapse;font-size:14px;color:#1f2d36;">
         <tr><td style="padding:8px 0;border-bottom:1px solid #e8e4da;color:#7a8877;">Booking Ref / Rujukan</td>
             <td style="padding:8px 0;border-bottom:1px solid #e8e4da;text-align:right;font-weight:bold;">${b.reference}</td></tr>
         <tr><td style="padding:8px 0;border-bottom:1px solid #e8e4da;color:#7a8877;">Stay / Penginapan</td>
@@ -59,22 +59,22 @@ function emailHtml(b: BookingEmailData): string {
         <tr><td style="padding:8px 0;border-bottom:1px solid #e8e4da;color:#7a8877;">Guests / Tetamu</td>
             <td style="padding:8px 0;border-bottom:1px solid #e8e4da;text-align:right;">${b.guests} · ${b.nights} nights</td></tr>
         <tr><td style="padding:12px 0;color:#7a8877;">Total / Jumlah</td>
-            <td style="padding:12px 0;text-align:right;font-size:18px;font-weight:bold;color:#0f1f14;">${money}</td></tr>
+            <td style="padding:12px 0;text-align:right;font-size:18px;font-weight:bold;color:#0e2231;">${money}</td></tr>
       </table>
-      <p style="color:#4a5a4e;font-size:13px;line-height:1.6;margin:20px 0 0;">
-        Our concierge will reach out 48 hours before arrival with river-transfer details.<br/>
+      <p style="color:#4a5a64;font-size:13px;line-height:1.6;margin:20px 0 0;">
+        Our concierge will reach out 48 hours before arrival with airport-transfer details.<br/>
         Konsierge kami akan menghubungi anda 48 jam sebelum ketibaan.
       </p>
     </div>
-    <div style="text-align:center;color:#8b9484;font-size:12px;padding:20px;">
-      Lot 88, Jalan Sungai Perahu, Hulu Langat, Selangor · +60 3-9021 4455
+    <div style="text-align:center;color:#8b929c;font-size:12px;padding:20px;">
+      Lot 88, Jalan Pantai Penarik, Setiu, Terengganu · +60 9-622 8899
     </div>
   </div>
 </body></html>`;
 }
 
 export async function sendBookingConfirmationEmail(b: BookingEmailData): Promise<{ ok: boolean; simulated: boolean; error?: string }> {
-  const subject = `Booking ${b.reference} confirmed — Rimba Serene Resort`;
+  const subject = `Booking ${b.reference} confirmed — Ombak Serene Resort`;
   const html = emailHtml(b);
   const resend = getResend();
 

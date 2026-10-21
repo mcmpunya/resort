@@ -3,7 +3,7 @@
 import { useI18n } from "@/lib/i18n";
 import { useApp } from "@/store/app-store";
 import { BrandMark } from "./navbar";
-import { MapPin, Phone, Mail, Leaf, Star } from "lucide-react";
+import { MapPin, Phone, Mail, Waves, Star } from "lucide-react";
 import { useSession } from "next-auth/react";
 import { Crown } from "lucide-react";
 
@@ -14,7 +14,7 @@ export function Footer() {
   const isAdmin = (session?.user as any)?.role === "ADMIN";
 
   return (
-    <footer className="mt-auto border-t border-border/60 bg-[oklch(0.24_0.035_158)] text-[oklch(0.92_0.02_95)] dark:bg-[oklch(0.14_0.02_160)]">
+    <footer className="mt-auto border-t border-border/60 bg-[oklch(0.26_0.04_220)] text-[oklch(0.92_0.02_95)] dark:bg-[oklch(0.13_0.025_225)]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-2 md:px-6 lg:grid-cols-4">
         <div className="space-y-4">
           <BrandMark onClick={() => navigate("home")} />
@@ -61,7 +61,7 @@ export function Footer() {
             <li>{t.footer.privacy}</li>
             <li>{t.footer.terms}</li>
             <li className="flex items-center gap-2 text-white/60">
-              <Leaf className="h-4 w-4 text-gold/70" /> {t.footer.builtNote}
+              <Waves className="h-4 w-4 text-gold/70" /> {t.footer.builtNote}
             </li>
           </ul>
         </div>

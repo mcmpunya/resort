@@ -157,16 +157,19 @@ function t_label(lang: string) {
 }
 
 export function BrandMark({ onClick }: { onClick?: () => void }) {
+  const { t } = useI18n();
   return (
     <button onClick={onClick} className="group flex items-center gap-2.5 text-left">
       <span className="relative flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform group-hover:scale-105">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-          <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z" />
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+          <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+          <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+          <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
         </svg>
         <span className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full border-2 border-background bg-gold" />
       </span>
       <span className="leading-tight">
-        <span className="block font-heading text-base font-bold tracking-wide">Rimba Serene</span>
+        <span className="block font-heading text-base font-bold tracking-wide">{t.brand}</span>
         <span className="block text-[10px] uppercase tracking-[0.3em] text-gold">Resort · Chalet</span>
       </span>
     </button>
@@ -301,7 +304,7 @@ export function Navbar() {
           {/* Book CTA */}
           <Button
             onClick={() => go("book")}
-            className="ml-1 hidden rounded-full bg-gold font-semibold text-[oklch(0.2_0.03_160)] hover:bg-gold/90 sm:inline-flex"
+            className="ml-1 hidden rounded-full bg-gold font-semibold text-[oklch(0.2_0.04_220)] hover:bg-gold/90 sm:inline-flex"
             size="sm"
           >
             <CalendarDays className="mr-1.5 h-4 w-4" />
@@ -334,7 +337,7 @@ export function Navbar() {
                   ))}
                   <button
                     onClick={() => go("book")}
-                    className="flex items-center gap-3 rounded-xl bg-gold px-4 py-3 text-sm font-semibold text-[oklch(0.2_0.03_160)]"
+                    className="flex items-center gap-3 rounded-xl bg-gold px-4 py-3 text-sm font-semibold text-[oklch(0.2_0.04_220)]"
                   >
                     <CalendarDays className="h-4 w-4" /> {t.nav.book}
                   </button>

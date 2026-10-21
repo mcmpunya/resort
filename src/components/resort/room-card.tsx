@@ -37,7 +37,7 @@ export function RoomCard({ room, index = 0 }: { room: RoomData; index?: number }
 
         <div className="absolute left-3 top-3 flex gap-2">
           {room.featured && (
-            <Badge className="bg-gold text-[oklch(0.2_0.03_160)] hover:bg-gold border-0 text-[10px] font-bold uppercase tracking-wider">
+            <Badge className="bg-gold text-[oklch(0.2_0.04_220)] hover:bg-gold border-0 text-[10px] font-bold uppercase tracking-wider">
               ★ {lang === "ms" ? "Utama" : "Featured"}
             </Badge>
           )}

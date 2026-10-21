@@ -10,9 +10,9 @@ export type Lang = "en" | "ms";
 
 export const en = {
   // ---------- Brand ----------
-  brand: "Rimba Serene",
+  brand: "Ombak Serene",
   brandSuffix: "Resort & Chalet",
-  tagline: "Rainforest Retreat in the Heart of Malaysia",
+  tagline: "Beachfront Retreat on Terengganu's Golden Coast",
 
   // ---------- Nav ----------
   nav: {
@@ -32,12 +32,12 @@ export const en = {
 
   // ---------- Hero ----------
   hero: {
-    eyebrow: "Kuala Lumpur · 90 minutes away",
+    eyebrow: "Pantai Penarik · Terengganu",
     titleA: "Where the",
-    titleEm: "rainforest",
-    titleB: "breathes",
+    titleEm: "waves",
+    titleB: "whisper",
     subtitle:
-      "Five handcrafted chalets and villas hidden in a misty valley of the Malaysian rainforest. River songs, canopy views and candle-lit nights await.",
+      "Five handcrafted chalets and villas on the golden sands of Penarik, Terengganu. Turquoise mornings, casuarina shade and candle-lit dinners by the tide await.",
     ctaExplore: "Explore the Chalets",
     ctaBook: "Check Availability",
     scroll: "Scroll to discover",
@@ -52,24 +52,24 @@ export const en = {
   home: {
     featuredEyebrow: "Signature stays",
     featuredTitle: "Our Most Loved Chalets",
-    featuredSub: "Handcrafted timber, canopy views and private pools — every stay is one of a kind.",
+    featuredSub: "Handcrafted timber, ocean horizons and private pools — every stay is one of a kind.",
     viewAll: "View all rooms & chalets",
     amenitiesEyebrow: "The experience",
     amenitiesTitle: "Everything You Need to Do Absolutely Nothing",
-    amenitiesSub: "From dawn river rituals to star-lit dinners, the resort slows time to jungle pace.",
-    amenityPoolT: "Canopy Infinity Pool",
-    amenityPoolD: "Swim above the valley as hornbills cross the treetops at eye level.",
-    amenitySpaT: "Rainforest Spa",
-    amenitySpaD: "Signature couples rituals with river-stone massage and virgin coconut oil.",
-    amenityDiningT: "Verandah Dining",
-    amenityDiningD: "Farm-to-table Malay cuisine served on open decks above the river.",
+    amenitiesSub: "From dawn walks on the sand to star-lit dinners by the tide, the resort slows time to island pace.",
+    amenityPoolT: "Sea-Edge Infinity Pool",
+    amenityPoolD: "Swim where the pool melts into the South China Sea as fishing boats drift home at sunset.",
+    amenitySpaT: "Ocean Breeze Spa",
+    amenitySpaD: "Signature couples rituals with warm sea-salt polish and virgin coconut oil.",
+    amenityDiningT: "Beachfront Dining",
+    amenityDiningD: "Catch-of-the-day Terengganu classics served on open decks above the sand.",
     storyEyebrow: "Our story",
     storyTitle: "Built by Hand, Kept by Heart",
     storyP1:
-      "Rimba Serene began in 2016 when the Yusof family decided their ancestral durian orchard was worth more standing than felled. Working with carpenters from three generations, they raised five chalets on reclaimed timber without cutting a single mature tree.",
+      "Ombak Serene began in 2016 when the Yusof family turned their father's old fishing jetty and three wooden chalets into a quiet beachfront retreat. Working with carpenters from three generations, they raised five sea-facing chalets from reclaimed boat timber without touching a single casuarina tree.",
     storyP2:
-      "Today the resort runs on solar power and rainwater, employs villagers from the valley, and plants ten hardwood saplings for every booking. Guests don't just visit the rainforest — they help keep it standing.",
-    storyStat1: "Trees planted since 2016",
+      "Today the resort runs on solar power and rainwater, employs villagers from the fishing kampung next door, and funds a turtle hatchery on the beach out front. Guests don't just visit Terengganu's golden coast — they help keep it wild.",
+    storyStat1: "Hatchlings released since 2016",
     storyStat2: "Solar-powered operations",
     storyStat3: "Local villagers employed",
     toursEyebrow: "Look around",
@@ -78,15 +78,15 @@ export const en = {
     toursCta: "Open 360° view",
     reviewsEyebrow: "Guest voices",
     reviewsTitle: "Loved by Guests from Everywhere",
-    ctaBandTitle: "The valley is calling.",
-    ctaBandSub: "Best rate guaranteed when you book direct — plus a complimentary river breakfast.",
+    ctaBandTitle: "The tide is calling.",
+    ctaBandSub: "Best rate guaranteed when you book direct — plus a complimentary beach breakfast.",
     ctaBandBtn: "Reserve Your Stay",
   },
 
   // ---------- Rooms ----------
   rooms: {
     title: "Rooms & Chalets",
-    subtitle: "Five ways to disappear into the rainforest",
+    subtitle: "Five ways to wake up by the sea",
     from: "From",
     perNight: "per night",
     night: "night",
@@ -158,7 +158,7 @@ export const en = {
     successTitle: "Terima kasih! Booking confirmed",
     successRef: "Booking reference",
     successEmail: "A confirmation email has been sent to",
-    successNote: "Our concierge will reach out 48 hours before arrival with river-transfer details.",
+    successNote: "Our concierge will reach out 48 hours before arrival with airport-transfer details.",
     bookAnother: "Book another stay",
     errDates: "Please select valid dates (check-out must be after check-in).",
     errOverlap: "Sorry, those dates were just booked. Please try different dates.",
@@ -172,7 +172,7 @@ export const en = {
     welcome: "Welcome back",
     welcomeSub: "Sign in to manage bookings and reviews",
     createAccount: "Create your account",
-    createSub: "Join Rimba Serene in one step",
+    createSub: "Join Ombak Serene in one step",
     name: "Your name",
     password: "Password",
     passwordHint: "Minimum 6 characters",
@@ -188,7 +188,7 @@ export const en = {
     account: "My Account",
     myBookings: "My bookings",
     myReviews: "My reviews",
-    noBookings: "No bookings yet — the rainforest awaits.",
+    noBookings: "No bookings yet — the beach awaits.",
     noReviews: "No reviews yet.",
     memberSince: "Member since",
     bookingRef: "Ref",
@@ -276,18 +276,18 @@ export const en = {
 
   // ---------- Footer ----------
   footer: {
-    aboutTitle: "Rimba Serene",
-    aboutText: "A family-run rainforest retreat in the hills of Hulu Langat, ninety minutes from Kuala Lumpur.",
+    aboutTitle: "Ombak Serene",
+    aboutText: "A family-run beachfront retreat on Pantai Penarik, forty-five minutes from Kuala Terengganu airport.",
     explore: "Explore",
     legal: "Legal",
     privacy: "Privacy Policy",
     terms: "Terms of Stay",
     contact: "Find Us",
-    address: "Lot 88, Jalan Sungai Perahu, Hulu Langat, Selangor 43100",
-    phone: "+60 3-9021 4455",
-    emailUs: "hello@rimbaserene.my",
-    rights: "© 2026 Rimba Serene Resort & Chalet. All rights reserved.",
-    builtNote: "Crafted with care for the rainforest.",
+    address: "Lot 88, Jalan Pantai Penarik, Setiu, Terengganu 22120",
+    phone: "+60 9-622 8899",
+    emailUs: "hello@ombakserene.my",
+    rights: "© 2026 Ombak Serene Resort & Chalet. All rights reserved.",
+    builtNote: "Crafted with care for the ocean.",
   },
 
   // ---------- Common ----------
@@ -310,9 +310,9 @@ export const en = {
 export type Dict = typeof en;
 
 export const ms: Dict = {
-  brand: "Rimba Serene",
+  brand: "Ombak Serene",
   brandSuffix: "Resor & Chalet",
-  tagline: "Percutian Rimba di Jantung Malaysia",
+  tagline: "Percutian Tepi Pantai di Pesisir Emas Terengganu",
 
   nav: {
     home: "Utama",
@@ -330,12 +330,12 @@ export const ms: Dict = {
   },
 
   hero: {
-    eyebrow: "Kuala Lumpur · 90 minit",
+    eyebrow: "Pantai Penarik · Terengganu",
     titleA: "Di mana",
-    titleEm: "rimba",
-    titleB: "menarik nafas",
+    titleEm: "ombak",
+    titleB: "berbisik",
     subtitle:
-      "Lima chalet dan vila binaan tangan yang tersembunyi di lembah berkabus rimba Malaysia. Lagu sungai, pemandangan kanopi dan malam bercahaya lilin menanti anda.",
+      "Lima chalet dan vila binaan tangan di pesisir emas Penarik, Terengganu. Pagi biru turki, teduhan kayu casuarina dan makan malam bercahaya lilin di tepi ombak menanti anda.",
     ctaExplore: "Terokai Chalet",
     ctaBook: "Semak Ketersediaan",
     scroll: "Tatal untuk meneroka",
@@ -349,24 +349,24 @@ export const ms: Dict = {
   home: {
     featuredEyebrow: "Penginapan utama",
     featuredTitle: "Chalet Paling Digemari",
-    featuredSub: "Kayu binaan tangan, pemandangan kanopi dan kolam peribadi — setiap penginapan unik.",
+    featuredSub: "Kayu binaan tangan, cakrawala laut dan kolam peribadi — setiap penginapan unik.",
     viewAll: "Lihat semua bilik & chalet",
     amenitiesEyebrow: "Pengalaman",
     amenitiesTitle: "Semua Yang Anda Perlukan Untuk Tidak Berbuat Apa-Apa",
-    amenitiesSub: "Dari ritual sungai waktu fajar hingga makan malam berbintang, resor ini memperlahankan masa mengikut rentak rimba.",
-    amenityPoolT: "Kolam Tak Terhingga Kanopi",
-    amenityPoolD: "Berenang di atas lembah sementara burung enggang melintas sebaris mata anda.",
-    amenitySpaT: "Spa Rimba",
-    amenitySpaD: "Ritual pasangan tersendiri dengan urut batu sungai dan minyak kelapa murni.",
-    amenityDiningT: "Makan di Berandah",
-    amenityDiningD: "Masakan Melayu ladang-ke-meja dihidang di dek terbuka menghadap sungai.",
+    amenitiesSub: "Dari berjalan fajar di atas pasir hingga makan malam berbintang di tepi ombak, resor ini memperlahankan masa mengikut rentak pulau.",
+    amenityPoolT: "Kolam Tak Terhingga Tepi Laut",
+    amenityPoolD: "Berenang di mana kolam bertemu Laut China Selatan sementara bot nelayan pulang di waktu senja.",
+    amenitySpaT: "Spa Bayu Laut",
+    amenitySpaD: "Ritual pasangan tersendiri dengan lulur garam laut hangat dan minyak kelapa murni.",
+    amenityDiningT: "Makan Tepi Pantai",
+    amenityDiningD: "Hidangan Terengganu daripada hasil laut hari ini dihidang di dek terbuka di atas pasir.",
     storyEyebrow: "Kisah kami",
     storyTitle: "Dibina dengan Tangan, Dijaga dengan Hati",
     storyP1:
-      "Rimba Serene bermula pada 2016 apabila keluarga Yusof memutuskan kebun durian warisan mereka lebih berdiri daripada ditebang. Bersama tukang kayu dari tiga generasi, mereka membina lima chalet dengan kayu guna semula tanpa menebang sebatang pokok matang.",
+      "Ombak Serene bermula pada 2016 apabila keluarga Yusof mengubah jeti nelayan warisan bapa mereka dan tiga chalet kayu menjadi peranginan tepi pantai yang tenang. Bersama tukang kayu dari tiga generasi, mereka membina lima chalet menghadap laut daripada kayu bot terpakai tanpa menebang sebatang pokok casuarina.",
     storyP2:
-      "Kini resor ini beroperasi dengan tenaga solar dan air hujan, menjalani penduduk kampung di lembah, dan menanam sepuluh anak benar kayu keras untuk setiap tempahan. Tetamu bukan sahaja melawat rimba — mereka mengekalkannya.",
-    storyStat1: "Pokok ditanam sejak 2016",
+      "Kini resor ini beroperasi dengan tenaga solar dan air hujan, menjalani penduduk kampung nelayan bersebelahan, dan menaja tapak penetasan penyu di pantai hadapan. Tetamu bukan sahaja melawat pesisir emas Terengganu — mereka mengekalkannya.",
+    storyStat1: "Anak penyu dilepaskan sejak 2016",
     storyStat2: "Operasi tenaga solar",
     storyStat3: "Penduduk tempatan bekerja",
     toursEyebrow: "Lihat sekeliling",
@@ -375,14 +375,14 @@ export const ms: Dict = {
     toursCta: "Buka pandangan 360°",
     reviewsEyebrow: "Suara tetamu",
     reviewsTitle: "Digemari Tetamu Dari Mana-mana",
-    ctaBandTitle: "Lembah ini memanggil.",
-    ctaBandSub: "Kadar terbaik apabila tempah terus — plus sarapan sungai percuma.",
+    ctaBandTitle: "Ombak memanggil.",
+    ctaBandSub: "Kadar terbaik apabila tempah terus — plus sarapan tepi pantai percuma.",
     ctaBandBtn: "Tempah Penginapan Anda",
   },
 
   rooms: {
     title: "Bilik & Chalet",
-    subtitle: "Lima cara untuk menghilang ke dalam rimba",
+    subtitle: "Lima cara untuk terjaga di tepi laut",
     from: "Bermula",
     perNight: "semalam",
     night: "malam",
@@ -453,7 +453,7 @@ export const ms: Dict = {
     successTitle: "Terima kasih! Tempahan disahkan",
     successRef: "Nombor rujukan",
     successEmail: "Emel pengesahan telah dihantar ke",
-    successNote: "Konsierge kami akan menghubungi anda 48 jam sebelum ketibaan dengan butiran pengangkutan sungai.",
+    successNote: "Konsierge kami akan menghubungi anda 48 jam sebelum ketibaan dengan butiran pengangkutan dari lapangan terbang.",
     bookAnother: "Tempah penginapan lain",
     errDates: "Sila pilih tarikh yang sah (daftar keluar mesti selepas daftar masuk).",
     errOverlap: "Maaf, tarikh tersebut baru ditempah. Sila cuba tarikh lain.",
@@ -466,7 +466,7 @@ export const ms: Dict = {
     welcome: "Selamat kembali",
     welcomeSub: "Log masuk untuk mengurus tempahan dan ulasan",
     createAccount: "Buka akaun anda",
-    createSub: "Sertai Rimba Serene dalam satu langkah",
+    createSub: "Sertai Ombak Serene dalam satu langkah",
     name: "Nama anda",
     password: "Kata laluan",
     passwordHint: "Sekurang-kurangnya 6 aksara",
@@ -482,7 +482,7 @@ export const ms: Dict = {
     account: "Akaun Saya",
     myBookings: "Tempahan saya",
     myReviews: "Ulasan saya",
-    noBookings: "Belum ada tempahan — rimba menanti.",
+    noBookings: "Belum ada tempahan — pantai menanti.",
     noReviews: "Belum ada ulasan.",
     memberSince: "Ahli sejak",
     bookingRef: "Rujukan",
@@ -567,18 +567,18 @@ export const ms: Dict = {
   },
 
   footer: {
-    aboutTitle: "Rimba Serene",
-    aboutText: "Peranginan rimba dikendalikan keluarga di bukit Hulu Langat, sembilan puluh minit dari Kuala Lumpur.",
+    aboutTitle: "Ombak Serene",
+    aboutText: "Peranginan tepi pantai dikendalikan keluarga di Pantai Penarik, empat puluh lima minit dari lapangan terbang Kuala Terengganu.",
     explore: "Terokai",
     legal: "Perundangan",
     privacy: "Dasar Privasi",
     terms: "Terma Penginapan",
     contact: "Cari Kami",
-    address: "Lot 88, Jalan Sungai Perahu, Hulu Langat, Selangor 43100",
-    phone: "+60 3-9021 4455",
-    emailUs: "hello@rimbaserene.my",
-    rights: "© 2026 Rimba Serene Resort & Chalet. Hak cipta terpelihara.",
-    builtNote: "Dibina dengan kasih sayang untuk rimba.",
+    address: "Lot 88, Jalan Pantai Penarik, Setiu, Terengganu 22120",
+    phone: "+60 9-622 8899",
+    emailUs: "hello@ombakserene.my",
+    rights: "© 2026 Ombak Serene Resort & Chalet. Hak cipta terpelihara.",
+    builtNote: "Dibina dengan kasih sayang untuk laut.",
   },
 
   common: {

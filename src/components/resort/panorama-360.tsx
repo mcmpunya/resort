@@ -204,7 +204,7 @@ export function Panorama360({
     <div
       ref={containerRef}
       className={`relative overflow-hidden rounded-2xl bg-muted ${className ?? ""}`}
-      style={{ background: "linear-gradient(160deg, #14261a 0%, #0d1a12 55%, #1a2c1e 100%)" }}
+      style={{ background: "linear-gradient(160deg, #0e2433 0%, #0a1926 55%, #123043 100%)" }}
     >
       <canvas
         ref={canvasRef}

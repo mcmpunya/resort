@@ -15,7 +15,7 @@ import { verifyPassword } from "@/lib/password";
 const adapter = PrismaAdapter(db) as any;
 
 export const authOptions: NextAuthOptions = {
-  secret: process.env.NEXTAUTH_SECRET || "rimba-serene-dev-secret-change-me",
+  secret: process.env.NEXTAUTH_SECRET || "ombak-serene-dev-secret-change-me",
   session: { strategy: "jwt", maxAge: 60 * 60 * 24 * 7 },
   adapter,
   pages: { signIn: "/" },

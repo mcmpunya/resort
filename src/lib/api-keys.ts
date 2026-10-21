@@ -11,7 +11,7 @@ export function sha256(value: string): string {
 }
 
 export function generateApiKey(): { key: string; hash: string; prefix: string } {
-  const key = `rsk_live_${crypto.randomBytes(16).toString("hex")}`;
+  const key = `osk_live_${crypto.randomBytes(16).toString("hex")}`;
   return { key, hash: sha256(key), prefix: key.slice(0, 12) };
 }
 

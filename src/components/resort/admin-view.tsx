@@ -601,7 +601,7 @@ export function AdminView() {
         <div className="rounded-3xl border border-border bg-card p-10">
           <Lock className="mx-auto h-10 w-10 text-gold" />
           <h1 className="font-heading mt-4 text-2xl font-bold">{t.admin.title}</h1>
-          <p className="mt-2 text-sm text-muted-foreground">{t.nav.signIn} — admin@rimbaserene.my / admin1234</p>
+          <p className="mt-2 text-sm text-muted-foreground">{t.nav.signIn} — admin@ombakserene.my / admin1234</p>
           <Button className="mt-5 rounded-full" onClick={() => navigate("account")}>{t.nav.signIn}</Button>
         </div>
       </div>

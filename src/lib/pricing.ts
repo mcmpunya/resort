@@ -1,5 +1,5 @@
 /**
- * Rimba Serene — Configurable Pricing Engine
+ * Ombak Serene — Configurable Pricing Engine
  *
  * Pure functions that compute a nightly quote for a room given:
  *  - room base price (or date-specific overrides)

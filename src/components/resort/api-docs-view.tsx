@@ -10,7 +10,7 @@ import { toast } from "sonner";
 import { Plug, Play, Copy, Terminal, ShieldCheck, Gauge } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const DEMO_KEY = "rsk_demo_0123456789abcdef0123456789abcdef";
+const DEMO_KEY = "osk_demo_0123456789abcdef0123456789abcdef";
 
 interface Endpoint {
   method: "GET" | "POST";
@@ -21,15 +21,15 @@ interface Endpoint {
 
 const ENDPOINTS: Endpoint[] = [
   { method: "GET", path: "/api/v1/rooms", key: "rooms" },
-  { method: "GET", path: "/api/v1/rooms/rainforest-villa", key: "roomDetail" },
-  { method: "GET", path: "/api/v1/availability?room=riverside-suite&checkIn=2026-11-10&checkOut=2026-11-13", key: "availability" },
+  { method: "GET", path: "/api/v1/rooms/ocean-villa", key: "roomDetail" },
+  { method: "GET", path: "/api/v1/availability?room=beachfront-suite&checkIn=2026-11-10&checkOut=2026-11-13", key: "availability" },
   {
     method: "POST",
     path: "/api/v1/quote",
     key: "quote",
     sample: JSON.stringify({ roomSlug: "honeymoon-pavilion", checkIn: "2026-12-20", checkOut: "2026-12-24" }, null, 2),
   },
-  { method: "GET", path: "/api/v1/reviews?room=rainforest-villa&limit=5", key: "reviews" },
+  { method: "GET", path: "/api/v1/reviews?room=ocean-villa&limit=5", key: "reviews" },
   { method: "GET", path: "/api/v1/me", key: "me" },
 ];
 
@@ -157,7 +157,7 @@ export function ApiDocsView() {
                       </span>
                     )}
                   </div>
-                  <pre className="max-h-72 overflow-auto rounded-xl bg-[oklch(0.2_0.03_160)] p-4 font-mono text-xs leading-relaxed text-[oklch(0.9_0.02_95)]">
+                  <pre className="max-h-72 overflow-auto rounded-xl bg-[oklch(0.2_0.04_220)] p-4 font-mono text-xs leading-relaxed text-[oklch(0.9_0.02_95)]">
                     {loading ? "…" : response || "—"}
                   </pre>
                 </div>

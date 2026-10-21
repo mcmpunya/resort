@@ -40,7 +40,7 @@
   --color-card: var(--card);
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
-  --color-forest: var(--forest);
+  --color-ocean: var(--ocean);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -49,90 +49,90 @@
 }
 
 /* ============================================================
-   THEME — Rainforest Luxury
-   Light: warm cream + deep forest green + antique gold
+   THEME — Beachfront Luxury (Terengganu)
+   Light: warm sand cream + deep ocean teal + sunset gold
    ============================================================ */
 :root {
   --radius: 0.8rem;
-  --forest: oklch(0.36 0.08 155);
+  --ocean: oklch(0.42 0.08 215);
   --gold: oklch(0.7 0.11 82);
   --gold-soft: oklch(0.86 0.09 88);
   --font-heading: var(--font-display-serif);
 
-  --background: oklch(0.965 0.017 95);
-  --foreground: oklch(0.24 0.035 158);
-  --card: oklch(0.99 0.008 95);
-  --card-foreground: oklch(0.24 0.035 158);
-  --popover: oklch(0.99 0.008 95);
-  --popover-foreground: oklch(0.24 0.035 158);
-  --primary: oklch(0.4 0.09 155);
-  --primary-foreground: oklch(0.97 0.015 95);
-  --secondary: oklch(0.92 0.025 100);
-  --secondary-foreground: oklch(0.3 0.05 158);
-  --muted: oklch(0.92 0.022 100);
-  --muted-foreground: oklch(0.5 0.03 150);
-  --accent: oklch(0.93 0.04 92);
-  --accent-foreground: oklch(0.32 0.05 150);
+  --background: oklch(0.968 0.014 88);
+  --foreground: oklch(0.26 0.04 220);
+  --card: oklch(0.99 0.008 90);
+  --card-foreground: oklch(0.26 0.04 220);
+  --popover: oklch(0.99 0.008 90);
+  --popover-foreground: oklch(0.26 0.04 220);
+  --primary: oklch(0.46 0.08 215);
+  --primary-foreground: oklch(0.97 0.015 90);
+  --secondary: oklch(0.92 0.025 92);
+  --secondary-foreground: oklch(0.32 0.05 218);
+  --muted: oklch(0.92 0.022 92);
+  --muted-foreground: oklch(0.5 0.03 215);
+  --accent: oklch(0.93 0.035 88);
+  --accent-foreground: oklch(0.34 0.05 215);
   --destructive: oklch(0.55 0.2 27);
-  --border: oklch(0.88 0.02 95);
-  --input: oklch(0.88 0.02 95);
+  --border: oklch(0.88 0.02 90);
+  --input: oklch(0.88 0.02 90);
   --ring: oklch(0.7 0.1 82);
-  --chart-1: oklch(0.5 0.1 155);
+  --chart-1: oklch(0.52 0.09 215);
   --chart-2: oklch(0.7 0.11 82);
   --chart-3: oklch(0.62 0.09 60);
-  --chart-4: oklch(0.42 0.06 160);
+  --chart-4: oklch(0.46 0.06 220);
   --chart-5: oklch(0.77 0.09 88);
-  --sidebar: oklch(0.975 0.014 95);
-  --sidebar-foreground: oklch(0.24 0.035 158);
-  --sidebar-primary: oklch(0.4 0.09 155);
-  --sidebar-primary-foreground: oklch(0.97 0.015 95);
-  --sidebar-accent: oklch(0.93 0.03 100);
-  --sidebar-accent-foreground: oklch(0.3 0.05 158);
-  --sidebar-border: oklch(0.88 0.02 95);
+  --sidebar: oklch(0.975 0.014 90);
+  --sidebar-foreground: oklch(0.26 0.04 220);
+  --sidebar-primary: oklch(0.46 0.08 215);
+  --sidebar-primary-foreground: oklch(0.97 0.015 90);
+  --sidebar-accent: oklch(0.93 0.03 92);
+  --sidebar-accent-foreground: oklch(0.32 0.05 218);
+  --sidebar-border: oklch(0.88 0.02 90);
   --sidebar-ring: oklch(0.7 0.1 82);
 }
 
 .dark {
   --font-heading: var(--font-display-serif);
 
-  --background: oklch(0.17 0.02 160);
-  --foreground: oklch(0.92 0.02 95);
-  --card: oklch(0.21 0.025 160);
-  --card-foreground: oklch(0.92 0.02 95);
-  --popover: oklch(0.21 0.025 160);
-  --popover-foreground: oklch(0.92 0.02 95);
+  --background: oklch(0.17 0.025 225);
+  --foreground: oklch(0.92 0.02 92);
+  --card: oklch(0.21 0.028 225);
+  --card-foreground: oklch(0.92 0.02 92);
+  --popover: oklch(0.21 0.028 225);
+  --popover-foreground: oklch(0.92 0.02 92);
   --primary: oklch(0.78 0.1 85);
-  --primary-foreground: oklch(0.2 0.03 160);
-  --secondary: oklch(0.26 0.03 160);
-  --secondary-foreground: oklch(0.92 0.02 95);
-  --muted: oklch(0.26 0.03 160);
-  --muted-foreground: oklch(0.68 0.025 120);
-  --accent: oklch(0.3 0.04 155);
-  --accent-foreground: oklch(0.92 0.02 95);
+  --primary-foreground: oklch(0.2 0.03 225);
+  --secondary: oklch(0.26 0.03 225);
+  --secondary-foreground: oklch(0.92 0.02 92);
+  --muted: oklch(0.26 0.03 225);
+  --muted-foreground: oklch(0.68 0.025 200);
+  --accent: oklch(0.3 0.04 220);
+  --accent-foreground: oklch(0.92 0.02 92);
   --destructive: oklch(0.65 0.19 25);
   --border: oklch(1 0 0 / 9%);
   --input: oklch(1 0 0 / 12%);
   --ring: oklch(0.78 0.1 85);
   --chart-1: oklch(0.78 0.1 85);
-  --chart-2: oklch(0.62 0.09 155);
+  --chart-2: oklch(0.64 0.09 215);
   --chart-3: oklch(0.7 0.11 82);
   --chart-4: oklch(0.55 0.08 60);
   --chart-5: oklch(0.85 0.09 88);
-  --sidebar: oklch(0.21 0.025 160);
-  --sidebar-foreground: oklch(0.92 0.02 95);
+  --sidebar: oklch(0.21 0.028 225);
+  --sidebar-foreground: oklch(0.92 0.02 92);
   --sidebar-primary: oklch(0.78 0.1 85);
-  --sidebar-primary-foreground: oklch(0.2 0.03 160);
-  --sidebar-accent: oklch(0.3 0.04 155);
-  --sidebar-accent-foreground: oklch(0.92 0.02 95);
+  --sidebar-primary-foreground: oklch(0.2 0.03 225);
+  --sidebar-accent: oklch(0.3 0.04 220);
+  --sidebar-accent-foreground: oklch(0.92 0.02 92);
   --sidebar-border: oklch(1 0 0 / 9%);
   --sidebar-ring: oklch(0.78 0.1 85);
 }
 
 /* ============================================================
    LAYOUT PERSONALITIES (apply on <html data-layout="…">)
-   grand  — serif display, generous radius (elegant estate)
+   grand  — serif display, generous radius (elegant seaside estate)
    modern — clean sans, medium radius (boutique minimal)
-   cozy   — rounded humanist sans, big radius (warm lodge)
+   cozy   — rounded humanist sans, big radius (warm beach lodge)
    ============================================================ */
 :root[data-layout="grand"] {
   --radius: 1rem;
@@ -160,7 +160,7 @@
   }
   ::selection {
     background: var(--gold);
-    color: oklch(0.2 0.03 160);
+    color: oklch(0.2 0.04 220);
   }
   html {
     scroll-behavior: smooth;
@@ -247,7 +247,7 @@
   animation: shimmer 2.8s infinite linear;
 }
 
-/* leaf pattern divider */
+/* wave pattern divider */
 .leaf-divider {
   height: 1px;
   background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--gold) 60%, transparent), transparent);

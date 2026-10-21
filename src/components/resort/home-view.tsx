@@ -7,10 +7,10 @@ import { useI18n, formatMoney } from "@/lib/i18n";
 import { useApp } from "@/store/app-store";
 import type { RoomData, ReviewData } from "@/lib/client-types";
 import { RoomCard } from "./room-card";
-import { AnimatedCounter, Reveal, SectionHeading, StarRating, FloatingLeaves } from "./motion-primitives";
+import { AnimatedCounter, Reveal, SectionHeading, StarRating, FloatingBubbles } from "./motion-primitives";
 import { Panorama360 } from "./panorama-360";
 import { Button } from "@/components/ui/button";
-import { CalendarDays, ChevronDown, Leaf, Sun, Users, Waves, Quote, Rotate3d } from "lucide-react";
+import { CalendarDays, ChevronDown, Shell, Sun, Users, Waves, Quote, Rotate3d, Flower2, Turtle } from "lucide-react";
 
 const stagger = {
   hidden: {},
@@ -50,18 +50,18 @@ export function HomeView() {
         <motion.div style={{ y: bgY }} className="absolute inset-0 scale-110">
           <img
             src="/images/hero-pano.png"
-            alt="Rimba Serene rainforest resort at golden hour"
+            alt="Ombak Serene beachfront resort on Pantai Penarik at golden hour"
             className="animate-ken-burns h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/35 to-black/70" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_35%,rgba(0,0,0,0.5)_100%)]" />
         </motion.div>
-        <FloatingLeaves count={7} />
+        <FloatingBubbles count={7} />
 
         <motion.div style={{ y: fgY, opacity: fade }} className="relative z-10 px-4 text-center text-white">
           <motion.div variants={stagger} initial="hidden" animate="show" className="mx-auto max-w-5xl">
             <motion.p variants={word} className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[11px] font-medium uppercase tracking-[0.3em] backdrop-blur-md">
-              <Leaf className="h-3.5 w-3.5 text-gold" />
+              <Shell className="h-3.5 w-3.5 text-gold" />
               {t.hero.eyebrow}
             </motion.p>
             <motion.h1 variants={word} className="font-heading text-5xl font-bold leading-[1.05] md:text-7xl lg:text-8xl">
@@ -73,7 +73,7 @@ export function HomeView() {
               {t.hero.subtitle}
             </motion.p>
             <motion.div variants={word} className="mt-9 flex flex-wrap items-center justify-center gap-3">
-              <Button size="lg" className="rounded-full bg-gold px-8 text-base font-semibold text-[oklch(0.2_0.03_160)] shadow-2xl shadow-gold/30 transition-transform hover:scale-105" onClick={() => navigate("rooms")}>
+              <Button size="lg" className="rounded-full bg-gold px-8 text-base font-semibold text-[oklch(0.2_0.04_220)] shadow-2xl shadow-gold/30 transition-transform hover:scale-105" onClick={() => navigate("rooms")}>
                 {t.hero.ctaExplore}
               </Button>
               <Button size="lg" variant="outline" className="rounded-full border-white/40 bg-white/10 px-8 text-base text-white backdrop-blur-md hover:bg-white/20 hover:text-white" onClick={() => navigate("book")}>
@@ -127,14 +127,14 @@ export function HomeView() {
       </section>
 
       {/* ================= AMENITIES ================= */}
-      <section className="relative overflow-hidden bg-[oklch(0.3_0.045_158)] py-24 text-[oklch(0.93_0.02_95)] dark:bg-[oklch(0.2_0.03_158)]">
+      <section className="relative overflow-hidden bg-[oklch(0.3_0.05_220)] py-24 text-[oklch(0.93_0.02_95)] dark:bg-[oklch(0.2_0.03_225)]">
         <div className="absolute inset-0 opacity-[0.06]" style={{ backgroundImage: "radial-gradient(circle at 20% 30%, #e8c47a 0%, transparent 40%), radial-gradient(circle at 80% 70%, #e8c47a 0%, transparent 40%)" }} />
         <div className="relative mx-auto max-w-7xl px-4 md:px-6">
           <SectionHeading eyebrow={t.home.amenitiesEyebrow} title={t.home.amenitiesTitle} sub={t.home.amenitiesSub} />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {[
               { img: "/images/amenity-pool.png", icon: <Waves className="h-5 w-5" />, title: t.home.amenityPoolT, desc: t.home.amenityPoolD },
-              { img: "/images/amenity-spa.png", icon: <Leaf className="h-5 w-5" />, title: t.home.amenitySpaT, desc: t.home.amenitySpaD },
+              { img: "/images/amenity-spa.png", icon: <Flower2 className="h-5 w-5" />, title: t.home.amenitySpaT, desc: t.home.amenitySpaD },
               { img: "/images/amenity-dining.png", icon: <Sun className="h-5 w-5" />, title: t.home.amenityDiningT, desc: t.home.amenityDiningD },
             ].map((a, i) => (
               <Reveal key={a.title} delay={i}>
@@ -142,7 +142,7 @@ export function HomeView() {
                   <img src={a.img} alt={a.title} loading="lazy" className="aspect-[3/4] w-full object-cover transition-transform duration-[1400ms] group-hover:scale-108 md:aspect-[4/5]" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-                    <div className="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gold text-[oklch(0.2_0.03_160)]">
+                    <div className="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gold text-[oklch(0.2_0.04_220)]">
                       {a.icon}
                     </div>
                     <h3 className="font-heading text-xl font-semibold">{a.title}</h3>
@@ -159,10 +159,10 @@ export function HomeView() {
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 md:px-6 lg:grid-cols-2">
         <div className="relative">
           <Reveal>
-            <img src="/images/story-exterior.png" alt="Wooden chalet exterior" loading="lazy" className="aspect-[4/3] w-full rounded-2xl object-cover shadow-2xl" />
+            <img src="/images/story-exterior.png" alt="Wooden chalets on Pantai Penarik" loading="lazy" className="aspect-[4/3] w-full rounded-2xl object-cover shadow-2xl" />
           </Reveal>
           <Reveal delay={2} className="absolute -bottom-10 -right-4 hidden w-52 md:block lg:-right-10">
-            <img src="/images/story-river.png" alt="Jungle river" loading="lazy" className="aspect-square w-full rounded-2xl border-8 border-background object-cover shadow-xl" />
+            <img src="/images/story-river.png" alt="Green turtle returning to the sea at dawn" loading="lazy" className="aspect-square w-full rounded-2xl border-8 border-background object-cover shadow-xl" />
           </Reveal>
           <div className="absolute -left-6 -top-6 -z-10 h-40 w-40 rounded-full bg-gold/20 blur-3xl" />
         </div>
@@ -175,7 +175,7 @@ export function HomeView() {
           <Reveal delay={2}>
             <div className="mt-8 grid grid-cols-3 gap-4">
               {[
-                { icon: <Leaf className="h-5 w-5" />, value: 12400, suffix: "+", label: t.home.storyStat1 },
+                { icon: <Turtle className="h-5 w-5" />, value: 12400, suffix: "+", label: t.home.storyStat1 },
                 { icon: <Sun className="h-5 w-5" />, value: 100, suffix: "%", label: t.home.storyStat2 },
                 { icon: <Users className="h-5 w-5" />, value: 34, suffix: "", label: t.home.storyStat3 },
               ].map((s) => (
@@ -199,7 +199,7 @@ export function HomeView() {
           <div className="relative">
             <Panorama360
               src="/images/hero-pano.png"
-              alt="360° view of the resort valley"
+              alt="360° view of the resort grounds and beach"
               hint={t.rooms.panoramaHint}
               autoRotateLabel={t.rooms.panoramaAuto}
               fullscreenLabel={t.rooms.panoramaFullscreen}
@@ -210,7 +210,7 @@ export function HomeView() {
                   <Rotate3d className="h-5 w-5" />
                 </span>
                 <div>
-                  <div className="font-semibold">{lang === "ms" ? "Lembah Resor — Pandangan Luar 360°" : "The Resort Valley — Exterior 360° Tour"}</div>
+                  <div className="font-semibold">{lang === "ms" ? "Kawasan Resor — Pandangan Luar 360°" : "The Resort Grounds — Exterior 360° Tour"}</div>
                   <div className="text-xs text-muted-foreground">{t.home.toursSub}</div>
                 </div>
               </div>
@@ -255,11 +255,11 @@ export function HomeView() {
       {/* ================= CTA BAND ================= */}
       <section className="relative overflow-hidden py-24">
         <img src="/images/story-river.png" alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-[oklch(0.2_0.03_158)]/75" />
+        <div className="absolute inset-0 bg-[oklch(0.2_0.04_220)]/75" />
         <Reveal className="relative z-10 mx-auto max-w-3xl px-4 text-center text-white">
           <h2 className="font-heading text-4xl font-bold md:text-5xl">{t.home.ctaBandTitle}</h2>
           <p className="mx-auto mt-4 max-w-xl text-white/85">{t.home.ctaBandSub}</p>
-          <Button size="lg" className="mt-8 rounded-full bg-gold px-10 text-base font-semibold text-[oklch(0.2_0.03_160)] shadow-2xl shadow-gold/40 hover:scale-105" onClick={() => navigate("book")}>
+          <Button size="lg" className="mt-8 rounded-full bg-gold px-10 text-base font-semibold text-[oklch(0.2_0.04_220)] shadow-2xl shadow-gold/40 hover:scale-105" onClick={() => navigate("book")}>
             <CalendarDays className="mr-2 h-5 w-5" />
             {t.home.ctaBandBtn}
           </Button>

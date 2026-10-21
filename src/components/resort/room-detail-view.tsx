@@ -153,7 +153,7 @@ export function RoomDetailView({ slug }: { slug: string }) {
           <div>
             <div className="flex flex-wrap items-center gap-2">
               {room.featured && (
-                <Badge className="border-0 bg-gold text-[oklch(0.2_0.03_160)]">★ {t.rooms.filterFeatured}</Badge>
+                <Badge className="border-0 bg-gold text-[oklch(0.2_0.04_220)]">★ {t.rooms.filterFeatured}</Badge>
               )}
               {room.panoramaImage && (
                 <Badge variant="outline" className="border-gold/50 text-gold">
@@ -522,7 +522,7 @@ export function RoomDetailView({ slug }: { slug: string }) {
               )}
             </AnimatePresence>
 
-            <Button size="lg" className="w-full rounded-full bg-gold text-base font-semibold text-[oklch(0.2_0.03_160)] hover:bg-gold/90" onClick={reserve}>
+            <Button size="lg" className="w-full rounded-full bg-gold text-base font-semibold text-[oklch(0.2_0.04_220)] hover:bg-gold/90" onClick={reserve}>
               <Sparkles className="mr-2 h-5 w-5" />
               {validDates ? t.rooms.bookThisRoom : t.rooms.checkAvailability}
             </Button>

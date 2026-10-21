@@ -144,7 +144,7 @@ export async function checkAvailability(
 export function generateBookingReference(): string {
   const rand = Math.random().toString(36).slice(2, 7).toUpperCase();
   const stamp = Date.now().toString(36).slice(-4).toUpperCase();
-  return `RSR-${stamp}${rand}`;
+  return `OSR-${stamp}${rand}`;
 }
 
 export { parseJsonArray };

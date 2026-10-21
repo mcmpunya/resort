@@ -389,7 +389,7 @@ export function BookingView({ initialRoomSlug }: { initialRoomSlug: string | nul
                   <ArrowLeft className="mr-1 h-4 w-4" /> {t.booking.back}
                 </Button>
                 <Button
-                  className="flex-1 rounded-full bg-gold font-semibold text-[oklch(0.2_0.03_160)] hover:bg-gold/90"
+                  className="flex-1 rounded-full bg-gold font-semibold text-[oklch(0.2_0.04_220)] hover:bg-gold/90"
                   disabled={bookMutation.isPending || !nameValue.trim() || !emailValue.trim()}
                   onClick={() => bookMutation.mutate()}
                 >

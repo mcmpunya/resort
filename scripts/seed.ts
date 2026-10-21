@@ -1,5 +1,5 @@
 /**
- * Seed script for Rimba Serene Resort
+ * Seed script for Ombak Serene Resort — Pantai Penarik, Terengganu
  * Run: bun run scripts/seed.ts
  */
 import { PrismaClient } from "@prisma/client";
@@ -29,15 +29,15 @@ async function main() {
   // ---------- Rooms ----------
   const rooms = [
     {
-      slug: "garden-chalet",
-      nameEn: "Garden Chalet",
-      nameMs: "Chalet Taman",
-      taglineEn: "Wake up to birdsong in a private garden hideaway",
-      taglineMs: "Bangun dengan lagu burung di sudut taman peribadi",
+      slug: "beach-chalet",
+      nameEn: "Beach Chalet",
+      nameMs: "Chalet Pantai",
+      taglineEn: "Steps from the sand, shaded by casuarina trees",
+      taglineMs: "Beberapa langkah dari pasir, berteduh kayu casuarina",
       descEn:
-        "Our Garden Chalets nestle among frangipani and ferns just steps from the main lobby. Hand-finished teak interiors, a king bed dressed in Egyptian cotton and a private veranda overlooking the tropical garden make this the perfect first taste of rainforest living. Morning light filters through the canopy while ceiling fans keep the breeze gentle all day long.",
+        "Our Beach Chalets sit just behind the dune line among swaying casuarinas, close enough that the waves lull you to sleep. Hand-finished teak interiors, a king bed dressed in Egyptian cotton and a private veranda facing the coconut grove make this the perfect first taste of island living. Morning light filters through the branches while ceiling fans keep the sea breeze gentle all day long.",
       descMs:
-        "Chalet Taman kami terletak di antara bunga kemboja dan paku-pakis, hanya beberapa langkah dari lobi utama. Dalaman kayu jati kemasan tangan, katil king dengan linen kapas Mesir dan beranda peribadi menghadap taman tropika menjadikannya pengalaman pertama hidup rimba yang sempurna. Cahaya pagi menembusi kanopi sementara kipas siling mengekalkan kelembutan angin sepanjang hari.",
+        "Chalet Pantai kami terletak di belakang garisan gumuk pasir di antara kayu casuarina, cukup dekat sehingga dentuman ombak membuai tidur anda. Dalaman kayu jati kemasan tangan, katil king dengan linen kapas Mesir dan beranda peribadi menghadap lalok kelapa menjadikannya pengalaman pertama hidup pulau yang sempurna. Cahaya pagi menembusi dahan sementara kipas siling mengekalkan kelembutan bayu sepanjang hari.",
       basePrice: 320,
       maxGuests: 2,
       bedrooms: 1,
@@ -72,15 +72,15 @@ async function main() {
       sortOrder: 1,
     },
     {
-      slug: "rainforest-villa",
-      nameEn: "Rainforest Villa",
-      nameMs: "Vila Rimba",
-      taglineEn: "Glass-walled living suspended in the canopy",
-      taglineMs: "Hidup berdinding kaca tergantung di kanopi",
+      slug: "ocean-villa",
+      nameEn: "Ocean Villa",
+      nameMs: "Vila Ombak",
+      taglineEn: "Overwater living with the horizon at your pillow",
+      taglineMs: "Hidup di atas air dengan cakrawala di hujung bantal",
       descEn:
-        "Suspended on stilts ten metres above the forest floor, the Rainforest Villa wraps you in green on three sides. Floor-to-ceiling glass opens the living room to the canopy, a freestanding stone bathtub sits beneath a skylight, and the canopy bed drifts under billowing mosquito-net silk. Gibbons call at dawn; fireflies rise from the valley at dusk.",
+        "Standing on stilts above the shallows, the Ocean Villa wraps you in blue on three sides. Floor-to-ceiling glass opens the living room to the horizon, a freestanding stone bathtub sits beneath a skylight, and the canopy bed drifts under billowing sheer silk. Sea eagles circle at dawn; bioluminescent plankton glow beneath the deck at dusk.",
       descMs:
-        "Terbina di atas tiang sepuluh meter dari lantai hutan, Vila Rimba melingkupi anda dengan kehijauan di tiga sisi. Kaca dari lantai ke siling membuka ruang tamu ke kanopi, tab mandi batu berdiri bebas di bawah skylight, dan katil kanopi terapung di bawah sutera kelambu. Gibbon bersuara saat fajar; kunang-kunang naik dari lembah saat senja.",
+        "Terbina di atas tiang di celah air cetek, Vila Ombak melingkupi anda dengan kebiruan di tiga sisi. Kaca dari lantai ke siling membuka ruang tamu ke garis ufuk, tab mandi batu berdiri bebas di bawah skylight, dan katil kanopi terapung di bawah sutera lut sinar. Helang laut berlegar saat fajar; plankton bercahaya berkilau di bawah dek saat senja.",
       basePrice: 580,
       maxGuests: 4,
       bedrooms: 1,
@@ -115,15 +115,15 @@ async function main() {
       sortOrder: 2,
     },
     {
-      slug: "riverside-suite",
-      nameEn: "Riverside Suite",
-      nameMs: "Suite Tepi Sungai",
-      taglineEn: "Fall asleep to the murmur of the jungle river",
-      taglineMs: "Tidur dibuai bisikan sungai rimba",
+      slug: "beachfront-suite",
+      nameEn: "Beachfront Suite",
+      nameMs: "Suite Tepi Pantai",
+      taglineEn: "Fall asleep to the hush of the tide",
+      taglineMs: "Tidur dibuai bisikan ombak",
       descEn:
-        "Perched at the water's edge, the Riverside Suite opens onto a private balcony that floats above the Sungai Perahu. A four-poster bed, deep rattan armchairs and a writing desk dressed in woven textiles create an atmosphere of slow colonial-era elegance, while the outdoor rain shower under the stars has become a guest favourite.",
+        "Perched at the water's edge, the Beachfront Suite opens onto a private balcony that floats above the sand of Pantai Penarik. A four-poster bed, deep rattan armchairs and a writing desk dressed in woven textiles create an atmosphere of slow coastal elegance, while the outdoor rain shower under the stars has become a guest favourite.",
       descMs:
-        "Berteduh di tepian air, Suite Tepi Sungai terbuka ke beranda peribadi yang terapung di atas Sungai Perahu. Katil empat tiang, kerusi rotan yang selesa dan meja tulis berhias tekstil tenunan mencipta suasana elegan era kolonial yang tenang, sementara pancuran hujan luaran di bawah bintang menjadi kegemaran tetamu.",
+        "Berteduh di tepian air, Suite Tepi Pantai terbuka ke beranda peribadi yang terapung di atas pasir Pantai Penarik. Katil empat tiang, kerusi rotan yang selesa dan meja tulis berhias tekstil tenunan mencipta suasana elegan pesisir yang tenang, sementara pancuran hujan luaran di bawah bintang menjadi kegemaran tetamu.",
       basePrice: 750,
       maxGuests: 4,
       bedrooms: 2,
@@ -138,7 +138,7 @@ async function main() {
       panoramaImage: "/images/room-riverside-pano.png",
       amenitiesEn: JSON.stringify([
         "Four-poster bed",
-        "River balcony",
+        "Sea-view balcony",
         "Outdoor rain shower",
         "Espresso machine",
         "Free laundry",
@@ -147,7 +147,7 @@ async function main() {
       ]),
       amenitiesMs: JSON.stringify([
         "Katil empat tiang",
-        "Beranda sungai",
+        "Beranda menghadap laut",
         "Pancuran hujan luaran",
         "Mesin espresso",
         "Cucian percuma",
@@ -158,15 +158,15 @@ async function main() {
       sortOrder: 3,
     },
     {
-      slug: "family-lodge",
-      nameEn: "Family Lodge",
-      nameMs: "Rumah Keluarga",
+      slug: "family-beach-lodge",
+      nameEn: "Family Beach Lodge",
+      nameMs: "Rumah Keluarga Pantai",
       taglineEn: "Room to roam for the whole troop",
       taglineMs: "Ruang luas untuk seluruh keluarga",
       descEn:
-        "Two queen bedrooms, a children's bunk nook with fairy lights, and a games veranda facing the forest garden — the Family Lodge was designed by parents, for parents. Kids receive a Junior Ranger kit on arrival, and the open-plan lounge converts to an extra sleeping area for up to six guests in total.",
+        "Two queen bedrooms, a children's bunk nook with fairy lights, and a games veranda facing the coconut grove — the Family Beach Lodge was designed by parents, for parents. Kids receive a Junior Ranger turtle kit on arrival, and the open-plan lounge converts to an extra sleeping area for up to six guests in total.",
       descMs:
-        "Dua bilik queen, sudut katil bertingkat untuk kanak-kanak dengan lampu fairy, dan beranda permainan menghadap taman hutan — Rumah Keluarga direka oleh ibu bapa, untuk ibu bapa. Kanak-kanak menerima kit Junior Ranger semasa ketibaan, dan ruang tamu terbuka boleh dijadikan kawasan tidur tambahan untuk enam tetamu.",
+        "Dua bilik queen, sudut katil bertingkat untuk kanak-kanak dengan lampu fairy, dan beranda permainan menghadap lalok kelapa — Rumah Keluarga Pantai direka oleh ibu bapa, untuk ibu bapa. Kanak-kanak menerima kit Junior Ranger penyu semasa ketibaan, dan ruang tamu terbuka boleh dijadikan kawasan tidur tambahan untuk enam tetamu.",
       basePrice: 980,
       maxGuests: 6,
       bedrooms: 2,
@@ -185,7 +185,7 @@ async function main() {
         "Games veranda",
         "Board games & books",
         "Kitchenette",
-        "Junior Ranger kit",
+        "Junior Ranger turtle kit",
         "Breakfast included",
       ]),
       amenitiesMs: JSON.stringify([
@@ -194,7 +194,7 @@ async function main() {
         "Beranda permainan",
         "Permainan papan & buku",
         "Dapur kecil",
-        "Kit Junior Ranger",
+        "Kit Junior Ranger penyu",
         "Sarapan disertakan",
       ]),
       featured: false,
@@ -204,12 +204,12 @@ async function main() {
       slug: "honeymoon-pavilion",
       nameEn: "Honeymoon Pavilion",
       nameMs: "Pavilion Bulan Madu",
-      taglineEn: "A candle-lit retreat with your own plunge pool",
-      taglineMs: "Tempat perlindungan bercahaya lilin dengan kolam peribadi",
+      taglineEn: "A candle-lit retreat with your own plunge pool by the sea",
+      taglineMs: "Tempat perlindungan bercahaya lilin dengan kolam peribadi tepi laut",
       descEn:
-        "Our most romantic address. The Honeymoon Pavilion hides at the end of a lantern-lit path, where a round canopy bed faces glass doors that slide fully open to your private plunge pool. Rose petals on arrival, a couples spa ritual and a private dawn breakfast on the pool deck are all part of the story.",
+        "Our most romantic address. The Honeymoon Pavilion hides at the end of a lantern-lit path, where a round canopy bed faces glass doors that slide fully open to your private plunge pool and the sea beyond. Rose petals on arrival, a couples spa ritual and a private dawn breakfast on the pool deck are all part of the story.",
       descMs:
-        "Alamat paling romantis kami. Pavilion Bulan Madu tersembunyi di hujung laluan berlampu, di mana katil kanopi bulat menghadap pintu kaca yang terbuka sepenuhnya ke kolam renang peribadi anda. Kelopak rose semasa ketibaan, ritual spa pasangan dan sarapan fajar peribadi di dek kolam semuanya sebahagian daripada pengalaman.",
+        "Alamat paling romantis kami. Pavilion Bulan Madu tersembunyi di hujung laluan berlampu, di mana katil kanopi bulat menghadap pintu kaca yang terbuka sepenuhnya ke kolam renang peribadi anda dengan laut di kejauhan. Kelopak rose semasa ketibaan, ritual spa pasangan dan sarapan fajar peribadi di dek kolam semuanya sebahagian daripada pengalaman.",
       basePrice: 1250,
       maxGuests: 2,
       bedrooms: 1,
@@ -254,6 +254,17 @@ async function main() {
   }
   console.log(`  rooms: ${rooms.length}`);
 
+  // Remove legacy forest-themed rooms from previous seeds
+  const legacySlugs = ["garden-chalet", "rainforest-villa", "riverside-suite", "family-lodge"];
+  for (const slug of legacySlugs) {
+    const legacy = await db.room.findUnique({ where: { slug } });
+    if (legacy) {
+      await db.booking.deleteMany({ where: { roomId: legacy.id } });
+      await db.room.delete({ where: { id: legacy.id } });
+      console.log(`  removed legacy room: ${slug}`);
+    }
+  }
+
   // ---------- Holidays (Malaysia 2026-2027) ----------
   const holidays = [
     { date: "2026-11-08", nameEn: "Deepavali", nameMs: "Deepavali" },
@@ -290,7 +301,7 @@ async function main() {
     },
     {
       name: "Year-End Peak Season",
-      description: "Dec 15 – Jan 5: festive school-holiday demand.",
+      description: "Dec 15 – Jan 5: festive school-holiday demand on the east coast.",
       kind: "SURCHARGE",
       mode: "PERCENT",
       value: 25,
@@ -312,7 +323,7 @@ async function main() {
     },
     {
       name: "Monsoon Season Discount",
-      description: "Nov 1 – Feb 28 off-peak: enjoy the quiet rainforest.",
+      description: "Nov 1 – Feb 28 northeast monsoon: quiet beaches, dramatic seas.",
       kind: "DISCOUNT",
       mode: "PERCENT",
       value: 12,
@@ -364,9 +375,9 @@ async function main() {
 
   // ---------- Users ----------
   const admin = await db.user.upsert({
-    where: { email: "admin@rimbaserene.my" },
+    where: { email: "admin@ombakserene.my" },
     create: {
-      email: "admin@rimbaserene.my",
+      email: "admin@ombakserene.my",
       name: "Resort Admin",
       role: "ADMIN",
       passwordHash: hashPassword("admin1234"),
@@ -375,9 +386,9 @@ async function main() {
     update: { role: "ADMIN", passwordHash: hashPassword("admin1234") },
   });
   const demo = await db.user.upsert({
-    where: { email: "demo@rimbaserene.my" },
+    where: { email: "demo@ombakserene.my" },
     create: {
-      email: "demo@rimbaserene.my",
+      email: "demo@ombakserene.my",
       name: "Demo Guest",
       role: "USER",
       passwordHash: hashPassword("demo1234"),
@@ -385,16 +396,16 @@ async function main() {
     },
     update: { passwordHash: hashPassword("demo1234") },
   });
-  console.log(`  users: admin@rimbaserene.my / admin1234, demo@rimbaserene.my / demo1234`);
+  console.log(`  users: admin@ombakserene.my / admin1234, demo@ombakserene.my / demo1234`);
 
   // ---------- Demo API key (known value for docs page) ----------
-  const demoKey = "rsk_demo_0123456789abcdef0123456789abcdef";
+  const demoKey = "osk_demo_0123456789abcdef0123456789abcdef";
   await db.apiKey.upsert({
     where: { keyHash: sha256(demoKey) },
     create: {
       name: "Demo Integration Key",
       keyHash: sha256(demoKey),
-      prefix: "rsk_demo_0123",
+      prefix: "osk_demo_0123",
       rateLimit: 60,
       active: true,
     },
@@ -407,20 +418,21 @@ async function main() {
   const bySlug = Object.fromEntries(roomRecords.map((r) => [r.slug, r.id]));
 
   const reviews = [
-    ["rainforest-villa", "Amelia & Josh", 5, "Suspended in the trees", "Waking up inside the canopy with mist rolling past the glass walls is something we will never forget. The stone bathtub under the skylight is pure theatre."],
-    ["rainforest-villa", "Nurul Hidayah", 5, "Villa Rimba terbaik!", "Pemandangan dari bilik luar biasa. Kakitangan sangat mesra dan sarapan di beranda adalah kemuncak kami. Pasti akan kembali!"],
-    ["rainforest-villa", "Tan Wei Ming", 4, "Amazing, slightly humid", "The villa is stunning and the bed is heaven. Bring the insect repellent they provide — you are genuinely in the jungle. Worth every ringgit."],
-    ["riverside-suite", "Sarah Linton", 5, "The outdoor shower!", "Falling asleep to the river and showering under the stars — this suite is magical. Staff remembered our coffee order by day two."],
-    ["riverside-suite", "Hafiz Rahman", 5, "Sungai yang menenangkan", "Suite yang sangat selesa. Duduk di beranda pada waktu petang dengan teh itu... momen paling damai percutian kami."],
-    ["garden-chalet", "Priya Nair", 4, "Great value hideaway", "Cozy, spotless and quiet. The veranda breakfast with birds everywhere was delightful. AC + fan combo keeps it perfectly cool."],
-    ["garden-chalet", "James O'Connor", 4, "Lovely first taste", "We stayed here before upgrading to the villa. Charming little chalet with everything you need — the gardens are beautifully kept."],
-    ["family-lodge", "The Kumars", 5, "Kids still talking about it", "The bunk nook and Junior Ranger kit made our 6-year-old feel like a real explorer. Parents escaped to the spa. Perfect balance."],
-    ["family-lodge", "Lim Chee Keong", 4, "Ruangs luas & mesra kanak", "Bilik yang besar, kanak-kanak gembira, kolam renang hampir kosong setiap pagi. Will come back with grandparents next time."],
-    ["honeymoon-pavilion", "Daniel & Mei", 5, "Honeymoon perfection", "Champagne, petals, our own pool under the rainforest stars. We booked three more nights before we even checked out."],
+    ["ocean-villa", "Amelia & Josh", 5, "Breakfast with the horizon", "Waking up to the sea stretching to the horizon through those glass walls is something we will never forget. The stone bathtub under the skylight is pure theatre."],
+    ["ocean-villa", "Nurul Hidayah", 5, "Vila Ombak terbaik!", "Pemandangan dari bilik luar biasa. Kakitangan sangat mesra dan sarapan di dek menghadap laut adalah kemuncak kami. Pasti akan kembali!"],
+    ["ocean-villa", "Tan Wei Ming", 4, "Amazing, wind in the evening", "The villa is stunning and the bed is heaven. Evening sea breeze gets lively — close the louvres and you are golden. Worth every ringgit."],
+    ["beachfront-suite", "Sarah Linton", 5, "The outdoor shower!", "Falling asleep to the waves and showering under the stars — this suite is magical. Staff remembered our coffee order by day two."],
+    ["beachfront-suite", "Hafiz Rahman", 5, "Ombak yang menenangkan", "Suite yang sangat selesa. Duduk di beranda pada waktu petang dengan teh itu... momen paling damai percutian kami."],
+    ["beach-chalet", "Priya Nair", 4, "Great value hideaway", "Cozy, spotless and quiet. The veranda breakfast with the coconut grove all around was delightful. AC + fan combo keeps it perfectly cool."],
+    ["beach-chalet", "James O'Connor", 4, "Lovely first taste", "We stayed here before upgrading to the villa. Charming little chalet with everything you need — the beach is literally a minute away."],
+    ["family-beach-lodge", "The Kumars", 5, "Kids still talking about it", "The bunk nook and the Junior Ranger turtle kit made our 6-year-old feel like a real marine biologist. Parents escaped to the spa. Perfect balance."],
+    ["family-beach-lodge", "Lim Chee Keong", 4, "Ruangs luas & mesra kanak", "Bilik yang besar, kanak-kanak gembira, kolam renang hampir kosong setiap pagi. Will come back with grandparents next time."],
+    ["honeymoon-pavilion", "Daniel & Mei", 5, "Honeymoon perfection", "Champagne, petals, our own pool under the stars with the sound of the sea. We booked three more nights before we even checked out."],
     ["honeymoon-pavilion", "Sofia Abdullah", 5, "Romantis yang sempurna", "Pavilion ini indah. Spa pasangan adalah kemuncak. Terima kasih untuk kejutan hari jadi kami!"],
   ] as const;
 
   for (const [slug, author, rating, title, comment] of reviews) {
+    if (!bySlug[slug]) continue;
     const exists = await db.review.findFirst({
       where: { roomId: bySlug[slug], authorName: author },
     });
@@ -442,7 +454,7 @@ async function main() {
   // ---------- Sample bookings (so availability shows real data) ----------
   const sampleBookings = [
     {
-      room: "rainforest-villa",
+      room: "ocean-villa",
       userId: demo.id,
       checkIn: "2026-11-10",
       checkOut: "2026-11-13",
@@ -451,8 +463,8 @@ async function main() {
       subtotal: 1740,
       total: 1740,
       guestName: "Demo Guest",
-      guestEmail: "demo@rimbaserene.my",
-      reference: "RSR-DEMO-1001",
+      guestEmail: "demo@ombakserene.my",
+      reference: "OSR-DEMO-1001",
     },
     {
       room: "honeymoon-pavilion",
@@ -465,7 +477,7 @@ async function main() {
       total: 6250,
       guestName: "Daniel Lim",
       guestEmail: "daniel@example.com",
-      reference: "RSR-DEMO-1002",
+      reference: "OSR-DEMO-1002",
     },
   ];
   for (const b of sampleBookings) {
