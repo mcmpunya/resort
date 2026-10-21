@@ -1,0 +1,193 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String?
+  image          String?
+  passwordHash   String?
+  role           String    @default("USER")
+  emailVerified  DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  accounts       Account[]
+  sessions       Session[]
+  bookings       Booking[]
+  reviews        Review[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+model Room {
+  id             String   @id @default(cuid())
+  slug           String   @unique
+  nameEn         String
+  nameMs         String
+  taglineEn      String
+  taglineMs      String
+  descEn         String
+  descMs         String
+  basePrice      Float
+  currency       String   @default("MYR")
+  maxGuests      Int
+  bedrooms       Int
+  beds           Int
+  baths          Float
+  sizeSqm        Int
+  images         String   @default("[]")
+  panoramaImage  String?
+  amenitiesEn    String   @default("[]")
+  amenitiesMs    String   @default("[]")
+  featured       Boolean  @default(false)
+  active         Boolean  @default(true)
+  sortOrder      Int      @default(0)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  bookings       Booking[]
+  reviews        Review[]
+  pricingOverrides PricingOverride[]
+}
+
+model PricingRule {
+  id           String   @id @default(cuid())
+  name         String
+  description  String   @default("")
+  kind         String
+  mode         String
+  value        Float
+  priority     Int      @default(100)
+  startDate    DateTime?
+  endDate      DateTime?
+  daysOfWeek   String   @default("[]")
+  minNights    Int?
+  minDaysAhead Int?
+  maxNights    Int?
+  applyOnHoliday Boolean @default(false)
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model PricingOverride {
+  id        String   @id @default(cuid())
+  roomId    String
+  date      DateTime
+  price     Float
+  note      String   @default("")
+  room      Room     @relation(fields: [roomId], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, date])
+}
+
+model Holiday {
+  id        String   @id @default(cuid())
+  date      DateTime @unique
+  nameEn    String
+  nameMs    String
+  region    String   @default("MY")
+}
+
+model Booking {
+  id          String   @id @default(cuid())
+  reference   String   @unique
+  roomId      String
+  userId      String?
+  checkIn     DateTime
+  checkOut    DateTime
+  nights      Int
+  guests      Int
+  nightly     String   @default("[]")
+  adjustments String   @default("[]")
+  subtotal    Float
+  total       Float
+  currency    String   @default("MYR")
+  status      String   @default("CONFIRMED")
+  guestName   String
+  guestEmail  String
+  guestPhone  String?
+  notes       String?
+  source      String   @default("WEB")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  room        Room     @relation(fields: [roomId], references: [id])
+  user        User?    @relation(fields: [userId], references: [id])
+  reviews     Review[]
+}
+
+model Review {
+  id         String   @id @default(cuid())
+  roomId     String
+  userId     String?
+  bookingId  String?
+  authorName String
+  rating     Int
+  title      String
+  comment    String
+  approved   Boolean  @default(true)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  room       Room     @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user       User?    @relation(fields: [userId], references: [id])
+  booking    Booking? @relation(fields: [bookingId], references: [id])
+}
+
+model ApiKey {
+  id         String    @id @default(cuid())
+  name       String
+  keyHash    String    @unique
+  prefix     String
+  rateLimit  Int       @default(60)
+  active     Boolean   @default(true)
+  lastUsedAt DateTime?
+  createdAt  DateTime  @default(now())
+}
+
+model EmailLog {
+  id        String   @id @default(cuid())
+  to        String
+  subject   String
+  type      String
+  status    String
+  provider  String   @default("resend")
+  error     String?
+  createdAt DateTime @default(now())
+}
