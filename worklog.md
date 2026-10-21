@@ -19,3 +19,18 @@ Stage Summary:
 - App complete and verified: SPA on "/" with views Home/Rooms/RoomDetail/Booking/Account/Admin/APIDocs; Prisma SQLite seeded; NextAuth credentials + conditional GitHub/Google; Resend with simulated fallback + email log; pricing engine with priority-stacked rules; /api/v1 with per-key rate limits; framer-motion animations; EN/MS dictionaries; light/dark + 3 layout themes.
 - Key files: src/components/resort/* (11 components), src/lib/* (i18n, pricing, auth, rate-limit, api-keys, email), src/app/api/** (rooms, bookings, reviews, pricing/quote, admin/*, auth/*, v1/*), prisma/schema.prisma, scripts/seed.ts, scripts/generate-images-beach.ts.
 - Demo logins: admin@ombakserene.my / admin1234 (ADMIN), demo@ombakserene.my / demo1234. Demo API key: osk_demo_0123456789abcdef0123456789abcdef (60 req/min).
+
+---
+Task ID: 2
+Agent: Main agent (Z.ai)
+Task: Fix "layout changes not working" — Grand/Modern/Cozy layout personalities showed no visible difference.
+
+Work Log:
+- Reproduced in browser: switcher DID apply data-layout + --radius + localStorage correctly, but computed --font-heading was EMPTY on <html> and h1 always fell back to system sans in all 3 layouts.
+- Root cause: next/font CSS variables (--font-display-serif, --font-geist-sans, --font-cozy) were declared on <body> className, while globals.css resolved --font-heading: var(--font-display-serif) on :root (html). Custom properties resolve at the defining element, so the reference failed on html and the whole --font-heading chain invalidated everywhere.
+- Fix in src/app/layout.tsx: moved the 4 next/font variable classes from <body> to <html>; added a pre-paint inline script that restores the saved rs-layout from localStorage before first paint (no more default-layout flash on reload; html has suppressHydrationWarning).
+- Fix in src/app/globals.css: per-layout --heading-tracking (grand 0.01em / modern -0.025em / cozy 0) and --heading-weight (700/800/800); base heading rule now font-family: var(--font-heading), var(--font-geist-sans), serif + letter-spacing + font-weight vars.
+- Verified with agent-browser: grand → Playfair Display + 1rem radius; modern → Geist + -2.4px tracking + 0.5rem; cozy → Nunito + 1.5rem (cards 36px); UI dropdown click works; reload restores saved layout pre-paint; dark mode compatible; eslint clean; no console/page errors. Screenshots: scripts/fix-layout-{grand-dark,modern,cozy}.png.
+
+Stage Summary:
+- Layout personalities fully functional again: switcher changes fonts, tracking, weights and radii; persistence survives reload without flash. No DB/API changes.

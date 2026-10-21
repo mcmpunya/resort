@@ -54,11 +54,29 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Restore saved layout personality before first paint so reloading with a
+  // non-default layout never flashes the default. Runs before hydration; the
+  // <html> element carries suppressHydrationWarning.
+  const layoutInit = `
+try {
+  var l = localStorage.getItem("rs-layout");
+  if (l === "grand" || l === "modern" || l === "cozy") {
+    document.documentElement.dataset.layout = l;
+  }
+} catch (e) {}
+`;
+
   return (
-    <html lang="en" suppressHydrationWarning data-layout="modern">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} ${nunito.variable} antialiased bg-background text-foreground min-h-screen flex flex-col`}
-      >
+    <html
+      lang="en"
+      suppressHydrationWarning
+      data-layout="modern"
+      className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} ${nunito.variable}`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: layoutInit }} />
+      </head>
+      <body className="antialiased bg-background text-foreground min-h-screen flex flex-col">
         <Providers>{children}</Providers>
         <Toaster />
       </body>
