@@ -57,3 +57,30 @@ export interface QuoteData {
   avgNightly: number;
   summary: QuoteSummary[];
 }
+
+/** One room row in a booking-wizard availability search */
+export interface AvailabilityRoom {
+  slug: string;
+  nameEn: string;
+  nameMs: string;
+  taglineEn: string;
+  taglineMs: string;
+  image: string | null;
+  basePrice: number;
+  currency: string;
+  maxGuests: number;
+  bedrooms: number;
+  rating: { avg: number | null; count: number };
+  available: boolean;
+  fitsGuests: boolean;
+  conflicts: number;
+  quote: Pick<QuoteData, "nightsCount" | "subtotal" | "total" | "totalSavings" | "currency" | "avgNightly" | "summary"> | null;
+}
+
+export interface AvailabilityResponse {
+  checkIn: string;
+  checkOut: string;
+  guests: number;
+  nightsCount: number;
+  rooms: AvailabilityRoom[];
+}

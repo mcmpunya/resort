@@ -34,3 +34,19 @@ Work Log:
 
 Stage Summary:
 - Layout personalities fully functional again: switcher changes fonts, tracking, weights and radii; persistence survives reload without flash. No DB/API changes.
+
+---
+Task ID: 3
+Agent: Main agent (Z.ai)
+Task: Rebuild booking flow — enter dates FIRST, then show ONE list of available rooms (replaces "pick a room, then enter dates per room").
+
+Work Log:
+- New internal endpoint POST /api/availability: { checkIn, checkOut, guests } → per-room availability (conflict check via checkAvailability) + live quote (via buildQuote: rules, holidays, overrides), fitsGuests capacity flag, sorted payload for the wizard.
+- Rewrote src/components/resort/booking-view.tsx as a 3-step wizard: Dates (check-in/out calendars + party-size selector 1..max capacity + "Find available chalets" CTA) → Chalets (all available rooms in one list, sorted by total price ascending; each card shows image, rating, capacity, top-2 pricing-rule chips, total for the stay + avg/night + Select; preferred room from room-detail CTA gets gold ring + "Your pick"; conflicts/capacity-misses shown in a muted "Not available for your dates" strip; empty state + error retry) → Details (guest info + itemized summary) → done screen unchanged.
+- Prefill path preserved: "Reserve this stay" on a room detail (dates chosen) lands directly on the Chalets step with that room highlighted; changing dates re-runs the search.
+- i18n: added booking keys EN+MS (steps.rooms, searchCta, roomsAvailable, noneAvailable, notAvailable, selectRoom, yourPick, changeDates, capacityMax, unavailableTitle, searchFailed, retry).
+- Types: added AvailabilityRoom/AvailabilityResponse to client-types.ts; fixed pre-existing type errors: removed `as const` on en dictionary (ms: Dict no longer errors on every translated string), widened computeQuote overrides date to string | Date (matches existing runtime handling).
+- Verified with agent-browser: dates step with disabled CTA until valid; search 28→31 Oct → "5 chalets available" sorted by total (RM927.36 Beach Chalet first) with Long Stay Discount / Weekend Surcharge chips; select → details → confirm → booking confirmed; prefill from Ocean Villa (26→29 Oct) → lands on list, "4 chalets available" (booked Beach Chalet correctly excluded) + YOUR PICK badge; BM strings ("4 chalet tersedia", "Ubah tarikh", "PILIHAN ANDA", "tetamu maks"); 6-guest search → "1 chalet tersedia" with capacity badges; mobile 390px renders stacked cards; tsc --noEmit now 0 errors under src/, eslint clean. Screenshots: scripts/fix-booking-{availability-list,prefill-list,mobile-list}.png.
+
+Stage Summary:
+- Booking now answers "what can I book for THESE dates" in one screen: dates → single availability list with live pricing → details. Room-detail CTAs still deep-link with dates + preferred room. New API: POST /api/availability. tsc clean under src/.

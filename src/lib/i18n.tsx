@@ -140,10 +140,21 @@ export const en = {
   // ---------- Booking ----------
   booking: {
     title: "Reserve your stay",
-    steps: { dates: "Dates", details: "Details", done: "Done" },
+    steps: { dates: "Dates", rooms: "Chalets", details: "Details", done: "Done" },
     checkIn: "Check-in",
     checkOut: "Check-out",
     chooseDates: "Choose your dates",
+    searchCta: "Find available chalets",
+    roomsAvailable: "chalets available",
+    noneAvailable: "No chalets match these dates — try shifting your stay a little.",
+    notAvailable: "Not available",
+    selectRoom: "Select",
+    yourPick: "Your pick",
+    changeDates: "Change dates",
+    capacityMax: "max",
+    unavailableTitle: "Not available for your dates",
+    searchFailed: "Search failed — please try again.",
+    retry: "Try again",
     guestsTotal: "Total guests",
     fullName: "Full name",
     email: "Email address",
@@ -305,7 +316,7 @@ export const en = {
     today: "Today",
     optional: "optional",
   },
-} as const;
+};
 
 export type Dict = typeof en;
 
@@ -435,10 +446,21 @@ export const ms: Dict = {
 
   booking: {
     title: "Tempah penginapan anda",
-    steps: { dates: "Tarikh", details: "Butiran", done: "Selesai" },
+    steps: { dates: "Tarikh", rooms: "Chalet", details: "Butiran", done: "Selesai" },
     checkIn: "Daftar masuk",
     checkOut: "Daftar keluar",
     chooseDates: "Pilih tarikh anda",
+    searchCta: "Cari chalet tersedia",
+    roomsAvailable: "chalet tersedia",
+    noneAvailable: "Tiada chalet untuk tarikh ini — cuba anjakan tarikh penginapan anda.",
+    notAvailable: "Tidak tersedia",
+    selectRoom: "Pilih",
+    yourPick: "Pilihan anda",
+    changeDates: "Ubah tarikh",
+    capacityMax: "maks",
+    unavailableTitle: "Tidak tersedia untuk tarikh anda",
+    searchFailed: "Carian gagal — sila cuba lagi.",
+    retry: "Cuba lagi",
     guestsTotal: "Jumlah tetamu",
     fullName: "Nama penuh",
     email: "Alamat emel",

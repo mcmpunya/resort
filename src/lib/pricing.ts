@@ -143,7 +143,7 @@ export function computeQuote(opts: {
   checkIn: string;
   checkOut: string;
   basePrice: number;
-  overrides?: { date: string; price: number }[];
+  overrides?: { date: string | Date; price: number }[];
   rules: PricingRuleData[];
   holidays?: { date: string; nameEn: string; nameMs: string }[];
   today?: Date;
